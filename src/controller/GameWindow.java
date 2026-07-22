@@ -145,8 +145,8 @@ public class GameWindow extends JFrame implements CityMapPanel.OnPlotClickListen
         }
 
         // Minispiel: Zufälliger Multiplikator & Mathe- / Reaktionsaufgabe
-        int a = (int) (Math.random() * 20) + 10;
-        int b = (int) (Math.random() * 20) + 10;
+        int a = (int) (Math.random() * 5) + 5;
+        int b = (int) (Math.random() * 5) + 5;
         int expectedResult = a * b;
 
         long startTime = System.currentTimeMillis();
